@@ -1,4 +1,4 @@
-![alt text](image.png)
+![Logo Sudamericano](IMAGENES/image.png)
 # **INFORME INTEGRIDAD DE LOS DATOS**
 **Asignatura**: ENTERPRISE NETWORKING, SEGURITY AND AUTOMATIÓN
 
@@ -11,4 +11,6 @@
 ## Inroducción
 
 La seguridad informática garantiza que la informacion este exactamente como esta, completa y libre de modificaciones. La integridad significa proteger la exactitud y la totalidad de la información con la integridad se garantiza que los datos no se alteren o se pierdan accidentalmente ni de forma maliciosa mientrar se guardan o se trasmiten.
+
+
 
